@@ -84,23 +84,21 @@ Aspiring **Software Development Engineer (SDE)** with a background in **Data Sci
 
 ## 📊 GitHub Activity & Statistics
 
-<!-- GitHub profile statistics are generated automatically from your public GitHub activity. -->
+> Stats cards are provided by a community-maintained service and may take a little time to refresh.
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Udayreddy1412&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Udayreddy1412&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Udayreddy1412&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Udayreddy1412&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Udayreddy1412&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Udayreddy1412&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
-</p>
+**View your official GitHub contribution activity:** [Udayreddy1412 – Contributions](https://github.com/Udayreddy1412)
 
 ---
 
