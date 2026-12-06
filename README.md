@@ -36,7 +36,7 @@ Aspiring **Software Development Engineer (SDE)** with a background in **Data Sci
 - Worked on an internship project focused on disease prediction using Machine Learning.
 - Used web technologies to build the user-facing application.
 - Explored how machine learning can support health-related prediction tasks.
-- GitHub:https://github.com/Udayreddy1412/disease_prediction
+- GitHub: [Disease Prediction System](https://github.com/Udayreddy1412/disease_prediction)
 
 ### 🔐 Universal User-Controlled Data Privacy and Cryptographic Protection System
 
@@ -82,11 +82,25 @@ Aspiring **Software Development Engineer (SDE)** with a background in **Data Sci
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity & Statistics
 
+<!-- GitHub profile statistics are generated automatically from your public GitHub activity. -->
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Udayreddy1412&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+</p>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Udayreddy1412&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Udayreddy1412&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Udayreddy1412&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
+</p>
 
 ---
 
